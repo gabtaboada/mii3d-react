@@ -1,16 +1,59 @@
-# React + Vite
+# mii3d
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-commerce de productos impresos en 3D, desarrollado con React como proyecto final del curso de React JS.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+mii3d es una tienda online donde se pueden explorar productos impresos en 3D, como juegos de ingenio, solitarios, objetos de decoración, vasos y mates. La aplicación permite [navegar el catálogo, filtrar por categoría, ver el detalle de cada producto, agregarlo al carrito y finalizar la compra].
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## Instalación y ejecución
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Requisitos previos
+
+- [Node.js](https://nodejs.org/) (versión 19 o superior)
+- npm 
+
+### Pasos
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/gabtaboada/mii3d-react.git
+   ```
+
+2. Entrar a la carpeta del proyecto:
+
+   ```bash
+   cd mii3d-react
+   ```
+
+3. Instalar las dependencias:
+
+   ```bash
+   npm install
+   ```
+
+4. Iniciar el servidor de desarrollo:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Abrir en el navegador la URL que aparece en la terminal (normalmente `http://localhost:5173/`).
+
+### Generar la versión de producción
+
+```bash
+npm run build
+```
+
+## Autor
+
+Gabriel Taboada ([@gabtaboada](https://github.com/gabtaboada))
